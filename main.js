@@ -54,8 +54,8 @@ function draw(){
     image(video, 0, 0, 500, 500);
     image(lasers, rEyeX - 50, rEyeY - 50, 100, 100);
     image(lasers, lEyeX - 50, lEyeY - 50, 100, 100);
-    image(lShoulderPad, rShoulderX - 200, rShoulderY - 80, 200, 200);
-    image(rShoulderPad, lShoulderX- 20, lShoulderY - 40, 200, 200);
+    image(lShoulderPad, rShoulderX - 200, rShoulderY - 60, 200, 200);
+    image(rShoulderPad, lShoulderX- 20, lShoulderY - 20, 200, 200);
 
 }
 
